@@ -1,0 +1,1 @@
+put the lua variable on the funkin lua in code
